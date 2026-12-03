@@ -1,9 +1,3 @@
-//
-// Source code recreated from a .class file by IntelliJ IDEA
-// (powered by Fernflower decompiler)
-//
-
-
 import java.awt.BorderLayout;
 import java.awt.Color;
 import java.awt.Component;
@@ -60,7 +54,7 @@ public class KamusApp extends JFrame {
         this.setTitle("Terjemahkan");
         this.setSize(420, 560);
         this.setDefaultCloseOperation(3);
-        this.setLocationRelativeTo((Component)null);
+        this.setLocationRelativeTo((Component) null);
         this.getContentPane().setBackground(this.BG_UTAMA);
         this.setLayout(new BorderLayout());
         JPanel mainPanel = new JPanel();
@@ -98,14 +92,14 @@ public class KamusApp extends JFrame {
         JButton btnSwap = this.buatTombolSwap();
         GridBagConstraints gbc = new GridBagConstraints();
         gbc.fill = 2;
-        gbc.weightx = (double)1.0F;
+        gbc.weightx = (double) 1.0F;
         dividerPanel.add(sepKiri, gbc);
         gbc.fill = 0;
-        gbc.weightx = (double)0.0F;
+        gbc.weightx = (double) 0.0F;
         gbc.insets = new Insets(0, 10, 0, 10);
         dividerPanel.add(btnSwap, gbc);
         gbc.fill = 2;
-        gbc.weightx = (double)1.0F;
+        gbc.weightx = (double) 1.0F;
         gbc.insets = new Insets(0, 0, 0, 0);
         dividerPanel.add(sepKanan, gbc);
         cardPanel.add(dividerPanel);
@@ -167,7 +161,7 @@ public class KamusApp extends JFrame {
     private JButton buatTombolSwap() {
         JButton btn = new JButton("⇅") {
             protected void paintComponent(Graphics g) {
-                Graphics2D g2 = (Graphics2D)g.create();
+                Graphics2D g2 = (Graphics2D) g.create();
                 g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
                 g2.setColor(this.getModel().isRollover() ? new Color(60, 60, 64) : KamusApp.this.BG_TOMBOL_SWAP);
                 g2.fillOval(0, 0, this.getWidth(), this.getHeight());
@@ -243,7 +237,7 @@ public class KamusApp extends JFrame {
             if (!teks.isEmpty() && !teks.equals("masukkan teks")) {
                 int idxTarget = this.comboTarget.getSelectedIndex();
                 if (this.kamus.containsKey(teks)) {
-                    String[] data = (String[])this.kamus.get(teks);
+                    String[] data = (String[]) this.kamus.get(teks);
                     this.areaOutput.setForeground(this.AKSEN_CYAN);
                     this.areaOutput.setText(data[idxTarget]);
                 } else {
@@ -383,7 +377,7 @@ public class KamusApp extends JFrame {
         }
 
         protected void paintComponent(Graphics g) {
-            Graphics2D g2 = (Graphics2D)g.create();
+            Graphics2D g2 = (Graphics2D) g.create();
             g2.setRenderingHint(RenderingHints.KEY_ANTIALIASING, RenderingHints.VALUE_ANTIALIAS_ON);
             g2.setColor(this.bgColor);
             g2.fillRoundRect(0, 0, this.getWidth(), this.getHeight(), this.radius, this.radius);
