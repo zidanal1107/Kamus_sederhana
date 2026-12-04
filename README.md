@@ -1,4 +1,4 @@
-# Aplikasi Kamus Multi-Bahasa (Tugas HashMap + GUI)
+# Aplikasi Kamus Sederhana (Tugas HashMap + GUI)
 
 Aplikasi desktop penerjemah sederhana berbasis **Java Swing** yang dibuat untuk mengimplementasikan struktur data **HashMap** dalam pencarian kosakata secara *real-time*.
 
